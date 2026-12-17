@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.purrcrypt.smoke" android:versionCode="3" android:versionName="R3">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <application android:label="PurrCrypt smoke test" android:extractNativeLibs="false"
+        android:allowBackup="false" android:debuggable="true">
+        <activity android:name=".SmokeActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+    <instrumentation android:name=".SmokeInstrumentation" android:targetPackage="org.purrcrypt.smoke" />
+</manifest>

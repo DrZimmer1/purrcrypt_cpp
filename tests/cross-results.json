@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "PHP public_from_private": 4,
+    "C++ public_from_private": 4,
+    "Rust -> Rust": 72,
+    "Rust -> PHP": 72,
+    "Rust -> C++": 72,
+    "PHP -> Rust": 72,
+    "PHP -> PHP": 72,
+    "PHP -> C++": 72,
+    "C++ -> Rust": 72,
+    "C++ -> PHP": 72,
+    "C++ -> C++": 72,
+    "AnimalCipher exact PHP match": 20,
+    "AnimalCipher roundtrip": 20,
+    "fresh ephemeral key": 2,
+    "wrong key rejected": 2,
+    "decompression limit": 2,
+    "tampering rejected": 4,
+    "invalid animal word rejected": 2,
+    "invalid scalar rejected": 3,
+    "invalid point rejected": 3
+  },
+  "total": 714
+}
